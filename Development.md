@@ -6,6 +6,18 @@
 yarn install
 ```
 
+## Running in development mode
+
+```
+yarn serve
+```
+
+## Building for production 
+
+```
+yarn build
+```
+
 ## Running Tests
 
 To run all tests:
