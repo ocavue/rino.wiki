@@ -1,3 +1,7 @@
+## 0.4.4 - 2020-01-23
+
+- Fix the drawer width issue in small screens.
+
 ## 0.4.3 - 2020-01-23
 
 - Fix the issue that 404 page show nothing.
