@@ -1,3 +1,8 @@
+## 0.5.0 - 2020-03-02
+
+- Use [Remirror](https://github.com/remirror/remirror)
+- Allow user to try Rino before sign-up
+
 ## 0.4.4 - 2020-01-23
 
 - Fix the drawer width issue in small screens.
