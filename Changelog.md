@@ -1,6 +1,6 @@
 ## 0.5.1 - 2020-03-08
 
-- Remove the unuseable search button
+- Remove the unusable search button
 
 ## 0.5.0 - 2020-03-02
 
