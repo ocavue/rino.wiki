@@ -1,15 +1,19 @@
+## 0.6.0 - 2020-03-15
+
+- Add two sections (inbox and trash) in the drawer.
+
 ## 0.5.2 - 2020-03-13
 
 - Fix #136.
 
 ## 0.5.1 - 2020-03-08
 
-- Remove the unusable search button
+- Remove the unusable search button.
 
 ## 0.5.0 - 2020-03-02
 
-- Add syntax highlighting for code block and source code mode
-- Allow user to try Rino before sign-up
+- Add syntax highlighting for code block and source code mode.
+- Allow user to try Rino before sign-up.
 
 ## 0.4.4 - 2020-01-23
 
