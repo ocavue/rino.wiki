@@ -1,3 +1,11 @@
+## 0.6.2 - 2020-03-23
+
+- Deploy https://rino.app to Google Firebase to increase speed.
+
+## 0.6.1 - 2020-03-21
+
+- Change the default theme to light.
+
 ## 0.6.0 - 2020-03-15
 
 - Add two sections (inbox and trash) in the drawer.
