@@ -1,4 +1,8 @@
-## 0.6.2 - 2020-03-23
+## 0.6.3 - 2020-03-23
+
+- Fix PWA support.
+
+## 0.6.2 - 2020-03-22
 
 - Deploy https://rino.app to Google Firebase to increase speed.
 
