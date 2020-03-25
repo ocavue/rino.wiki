@@ -1,3 +1,7 @@
+## 0.6.4 - 2020-03-25
+
+- Change PWA theme color.
+
 ## 0.6.3 - 2020-03-25
 
 - Fix PWA support.
