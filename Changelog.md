@@ -1,3 +1,9 @@
+## 0.6.5 - 2020-04-03
+
+- Fix the markdown text of tables.
+- Add two languages for code blocks: JSON and YAML.
+- Disable the add button when selecting the trash selection.
+
 ## 0.6.4 - 2020-03-25
 
 - Change PWA theme color.
