@@ -1,3 +1,7 @@
+## 0.6.6 - 2020-04-11
+
+- Change the address bar color.
+
 ## 0.6.5 - 2020-04-03
 
 - Fix the markdown text of tables.
