@@ -1,3 +1,7 @@
+## 0.6.7 - 2020-04-16
+
+- Add syntax highlighting support for more languages
+
 ## 0.6.6 - 2020-04-11
 
 - Change PWA theme color.
